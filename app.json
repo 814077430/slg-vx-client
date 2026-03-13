@@ -20,21 +20,15 @@
     "list": [
       {
         "pagePath": "pages/game/game",
-        "text": "游戏",
-        "iconPath": "images/game.png",
-        "selectedIconPath": "images/game-active.png"
+        "text": "🎮 游戏"
       },
       {
         "pagePath": "pages/chat/chat",
-        "text": "聊天",
-        "iconPath": "images/chat.png",
-        "selectedIconPath": "images/chat-active.png"
+        "text": "💬 聊天"
       },
       {
         "pagePath": "pages/profile/profile",
-        "text": "我的",
-        "iconPath": "images/profile.png",
-        "selectedIconPath": "images/profile-active.png"
+        "text": "👤 我的"
       }
     ]
   },
