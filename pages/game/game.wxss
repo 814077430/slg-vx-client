@@ -1,0 +1,222 @@
+.resource-bar {
+  display: flex;
+  justify-content: space-around;
+  background-color: #2c3e50;
+  padding: 20rpx;
+  border-radius: 12rpx;
+  margin-bottom: 20rpx;
+}
+
+.resource-item {
+  display: flex;
+  align-items: center;
+  color: white;
+}
+
+.resource-icon {
+  font-size: 36rpx;
+  margin-right: 10rpx;
+}
+
+.resource-value {
+  font-size: 32rpx;
+  font-weight: bold;
+}
+
+.player-info {
+  display: flex;
+  justify-content: space-between;
+  padding: 20rpx;
+  background-color: white;
+  border-radius: 12rpx;
+  margin-bottom: 20rpx;
+}
+
+.player-name {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.player-pos, .player-level {
+  font-size: 28rpx;
+  color: #666;
+}
+
+.map-container {
+  background-color: #8fbc8f;
+  border-radius: 12rpx;
+  padding: 20rpx;
+  margin-bottom: 20rpx;
+}
+
+.map-row {
+  display: flex;
+  justify-content: center;
+}
+
+.map-cell {
+  width: 60rpx;
+  height: 60rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1rpx solid #6b8e6b;
+  font-size: 24rpx;
+}
+
+.cell-empty {
+  background-color: #90ee90;
+}
+
+.cell-player {
+  background-color: #3498db;
+  color: white;
+  font-weight: bold;
+}
+
+.cell-other {
+  background-color: #e74c3c;
+  color: white;
+}
+
+.controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.direction-pad {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.direction-row {
+  display: flex;
+  justify-content: center;
+}
+
+.btn-direction {
+  width: 100rpx;
+  height: 100rpx;
+  margin: 5rpx;
+  padding: 0;
+  font-size: 40rpx;
+  line-height: 100rpx;
+  background-color: #34495e;
+  color: white;
+  border: none;
+  border-radius: 12rpx;
+}
+
+.btn-direction:active {
+  background-color: #2c3e50;
+}
+
+.btn-center {
+  background-color: #27ae60;
+}
+
+.action-buttons {
+  display: flex;
+  flex-direction: column;
+}
+
+.btn-action {
+  width: 180rpx;
+  margin: 10rpx 0;
+  padding: 20rpx;
+  font-size: 28rpx;
+  background-color: #f39c12;
+  color: white;
+  border: none;
+  border-radius: 12rpx;
+}
+
+.btn-action:active {
+  background-color: #e67e22;
+}
+
+/* 聊天面板 */
+.chat-panel {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 600rpx;
+  background-color: white;
+  border-radius: 24rpx 24rpx 0 0;
+  box-shadow: 0 -4rpx 20rpx rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30rpx;
+  border-bottom: 2rpx solid #eee;
+  font-size: 32rpx;
+  font-weight: bold;
+}
+
+.btn-close {
+  width: 60rpx;
+  height: 60rpx;
+  padding: 0;
+  font-size: 40rpx;
+  line-height: 60rpx;
+  background-color: transparent;
+  color: #999;
+  border: none;
+}
+
+.chat-messages {
+  flex: 1;
+  padding: 20rpx;
+}
+
+.chat-message {
+  padding: 15rpx 0;
+  border-bottom: 1rpx solid #f0f0f0;
+}
+
+.chat-username {
+  color: #2c3e50;
+  font-weight: bold;
+  margin-right: 10rpx;
+}
+
+.chat-content {
+  color: #333;
+}
+
+.chat-time {
+  float: right;
+  color: #999;
+  font-size: 24rpx;
+}
+
+.chat-input-area {
+  display: flex;
+  padding: 20rpx;
+  border-top: 2rpx solid #eee;
+}
+
+.chat-input {
+  flex: 1;
+  padding: 20rpx;
+  border: 2rpx solid #ddd;
+  border-radius: 8rpx;
+  margin-right: 20rpx;
+}
+
+.btn-send {
+  width: 120rpx;
+  background-color: #2c3e50;
+  color: white;
+  border: none;
+  border-radius: 8rpx;
+}

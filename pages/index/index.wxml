@@ -1,0 +1,101 @@
+<view class="container">
+  <view class="header">
+    <image class="logo" src="/images/logo.png" mode="aspectFit"></image>
+    <text class="title">SLG 战略游戏</text>
+    <text class="subtitle">微信小程序版</text>
+  </view>
+
+  <!-- 标签切换 -->
+  <view class="tab-bar">
+    <view 
+      class="tab-item {{activeTab === 'login' ? 'active' : ''}}"
+      data-tab="login"
+      bindtap="switchTab"
+    >
+      登录
+    </view>
+    <view 
+      class="tab-item {{activeTab === 'register' ? 'active' : ''}}"
+      data-tab="register"
+      bindtap="switchTab"
+    >
+      注册
+    </view>
+  </view>
+
+  <!-- 错误提示 -->
+  <view class="error-msg" wx:if="{{errorMsg}}">
+    {{errorMsg}}
+  </view>
+
+  <!-- 登录表单 -->
+  <view class="form" wx:if="{{activeTab === 'login'}}">
+    <input 
+      class="input"
+      type="text"
+      placeholder="用户名"
+      value="{{username}}"
+      bindinput="onUsernameInput"
+    />
+    <input 
+      class="input"
+      type="password"
+      placeholder="密码"
+      value="{{password}}"
+      bindinput="onPasswordInput"
+    />
+    
+    <button 
+      class="btn btn-primary"
+      bindtap="login"
+      loading="{{isLoading}}"
+    >
+      登录
+    </button>
+    
+    <button 
+      class="btn btn-secondary"
+      bindtap="guestLogin"
+    >
+      游客登录
+    </button>
+  </view>
+
+  <!-- 注册表单 -->
+  <view class="form" wx:if="{{activeTab === 'register'}}">
+    <input 
+      class="input"
+      type="text"
+      placeholder="用户名"
+      value="{{username}}"
+      bindinput="onUsernameInput"
+    />
+    <input 
+      class="input"
+      type="password"
+      placeholder="密码（至少6位）"
+      value="{{password}}"
+      bindinput="onPasswordInput"
+    />
+    <input 
+      class="input"
+      type="text"
+      placeholder="邮箱"
+      value="{{email}}"
+      bindinput="onEmailInput"
+    />
+    
+    <button 
+      class="btn btn-primary"
+      bindtap="register"
+      loading="{{isLoading}}"
+    >
+      注册
+    </button>
+  </view>
+
+  <!-- 说明 -->
+  <view class="footer">
+    <text class="text-muted">连接服务器: localhost:8080</text>
+  </view>
+</view>

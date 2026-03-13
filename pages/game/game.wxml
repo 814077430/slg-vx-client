@@ -1,0 +1,63 @@
+<view class="container">
+  <!-- 资源栏 -->
+  <view class="resource-bar">
+    <view class="resource-item">
+      <text class="resource-icon">💰</text>
+      <text class="resource-value">{{resources.gold || 0}}</text>
+    </view>
+    <view class="resource-item">
+      <text class="resource-icon">🪵</text>
+      <text class="resource-value">{{resources.wood || 0}}</text>
+    </view>
+    <view class="resource-item">
+      <text class="resource-icon">🌾</text>
+      <text class="resource-value">{{resources.food || 0}}</text>
+    </view>
+    <view class="resource-item">
+      <text class="resource-icon">🪨</text>
+      <text class="resource-value">{{resources.stone || 0}}</text>
+    </view>
+  </view>
+
+  <!-- 玩家信息 -->
+  <view class="player-info" wx:if="{{playerData}}">
+    <text class="player-name">{{playerData.username}}</text>
+    <text class="player-pos">位置: ({{playerData.x}}, {{playerData.y}})</text>
+    <text class="player-level">等级: {{playerData.level || 1}}</text>
+  </view>
+
+  <!-- 地图 -->
+  <view class="map-container">
+    <view class="map-row" wx:for="{{getMapRange()}}" wx:for-item="row" wx:key="index">
+      <view 
+        class="map-cell {{item.style}}"
+        wx:for="{{row}}"
+        wx:key="x"
+      >
+        {{item.content}}
+      </view>
+    </view>
+  </view>
+
+  <!-- 操作按钮 -->
+  <view class="controls">
+    <!-- 方向键 -->
+    <view class="direction-pad">
+      <view class="direction-row">
+        <button class="btn-direction" data-direction="up" bindtap="move">↑</button>
+      </view>
+      <view class="direction-row">
+        <button class="btn-direction" data-direction="left" bindtap="move">←</button>
+        <button class="btn-direction btn-center" bindtap="who">👁</button>
+        <button class="btn-direction" data-direction="right" bindtap="move">→</button>
+      </view>
+      <view class="direction-row">
+        <button class="btn-direction" data-direction="down" bindtap="move">↓</button>
+      </view>
+    </view>
+
+    <!-- 功能按钮 -->
+    <view class="action-buttons">
+      <button class="btn-action" data-type="farm" bindtap="build">🚜 农场</button>
+      <button class="btn-action" data-type="mine" bindtap="build">⛏ 矿场</button>
+      <button class="btn-action" data-type="barracks"
